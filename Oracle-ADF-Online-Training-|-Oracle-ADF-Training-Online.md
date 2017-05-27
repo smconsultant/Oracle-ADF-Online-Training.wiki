@@ -1,0 +1,3 @@
+Oracle ADF or Oracle Application development framework provide a java framework to develop enterprise level application and provides an advance infrastructure. It supports fast application development based on readymade tailored application with visual tools.
+         If you are interested to be the one professional on Oracle ADF development contact us at +1 650 585 2312 Oracle ADF Training at S & M Consultant from fully experienced consultants with strong practical data sharing.  Request for a demo today at (+1) 650-585-2312 or else send mail to contact@smconsultant.com to get more knowledge on Oracle ADF course contents.
+[Oracle ADF Online Training](http://smconsultant.com/oracle-adf-online-training-usa-uk-india-canada-singapore/)
